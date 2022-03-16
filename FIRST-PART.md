@@ -1,0 +1,3 @@
+
+The first RPGs appeared in the 1970s and were tabletop games. Several players were physically gathered around a game table, presided over by a game master. Each protagonist was given a blank sheet of paper on which to choose a class of characters (ahhh the good old days of paper and pencil!). The game was played like a board game, with the moves and actions being made with the help of several types of dice. The game master, with the help of an explanatory book, told a story and the context in which the actions took place. His mission was to guide the players through their quests and the realization of the different missions.
+
